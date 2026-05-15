@@ -1,0 +1,58 @@
+# Compiled class files
+*.class
+
+# Maven build output
+target/
+
+# Log files
+*.log
+
+# Database files (auto-generated on first run)
+*.db
+*.db-shm
+*.db-wal
+
+# BlueJ files
+*.bjp
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.eclipse
+.classpath
+.project
+.settings/
+*.launch
+nbproject/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Maven wrapper
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/

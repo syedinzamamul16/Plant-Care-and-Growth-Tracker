@@ -1,0 +1,207 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: linear-gradient(to bottom, #0a2e1a, #1a4a2a);
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: rgba(255,255,255,0.05);
+}
+
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: rgba(76,175,80,0.5);
+    -fx-background-radius: 5;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 2;
+}
+
+.list-view {
+    -fx-background-color: #2d2d2d;
+    -fx-control-inner-background: #2d2d2d;
+    -fx-background-radius: 10;
+    -fx-border-color: #4caf50;
+    -fx-border-radius: 10;
+    -fx-border-width: 1.5;
+}
+
+.list-view:focused {
+    -fx-border-color: #81c784;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e8f5e9;
+    -fx-padding: 2 0 2 0;
+}
+
+.list-cell:selected {
+    -fx-background-color: rgba(76,175,80,0.35);
+    -fx-background-radius: 8;
+}
+
+.list-cell:hover {
+    -fx-background-color: rgba(255,255,255,0.06);
+}
+
+.split-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 10;
+}
+
+.split-pane-divider {
+    -fx-background-color: rgba(76,175,80,0.4);
+    -fx-padding: 0 1 0 1;
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-weight: bold;
+}
+
+.label {
+    -fx-text-fill: #e8f5e9;
+}
+
+.separator .line {
+    -fx-border-color: rgba(255,255,255,0.15);
+    -fx-border-width: 0.5;
+}
+
+.progress-bar .track {
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-background-radius: 5;
+}
+
+.progress-bar .bar {
+    -fx-background-radius: 5;
+    -fx-background-insets: 0;
+}
+
+.chart {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.chart-plot-background {
+    -fx-background-color: rgba(255,255,255,0.04);
+    -fx-background-radius: 5;
+}
+
+.chart-title {
+    -fx-text-fill: #a5d6a7;
+    -fx-font-weight: bold;
+}
+
+.axis {
+    -fx-tick-label-fill: #aaa;
+}
+
+.axis-label {
+    -fx-text-fill: #aaa;
+}
+
+.default-color0.chart-bar {
+    -fx-bar-fill: #4caf50;
+}
+
+.default-color1.chart-bar {
+    -fx-bar-fill: #ff9800;
+}
+
+.default-color2.chart-bar {
+    -fx-bar-fill: #f44336;
+}
+
+.default-color3.chart-bar {
+    -fx-bar-fill: #666666;
+}
+
+.dialog-pane {
+    -fx-background-color: #1a472a;
+}
+
+.dialog-pane .content.label {
+    -fx-text-fill: #e8f5e9;
+    -fx-font-size: 14px;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #0d3b1f;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #e8f5e9;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: #4caf50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #388e3c;
+}
+
+.combo-box {
+    -fx-background-color: #2d2d2d;
+    -fx-text-fill: white;
+    -fx-border-color: #4caf50;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #2d2d2d;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #2d2d2d;
+    -fx-border-color: #4caf50;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: rgba(76,175,80,0.3);
+}
+
+.text-field {
+    -fx-background-color: #2d2d2d;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #777777;
+    -fx-border-color: #4caf50;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused {
+    -fx-border-color: #81c784;
+    -fx-border-width: 2;
+}
+
+.tooltip {
+    -fx-background-color: #1b5e20;
+    -fx-text-fill: #e8f5e9;
+    -fx-background-radius: 8;
+    -fx-border-color: #4caf50;
+    -fx-border-radius: 8;
+    -fx-font-size: 13px;
+}
