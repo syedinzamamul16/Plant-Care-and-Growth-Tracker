@@ -81,8 +81,8 @@ git --version
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PlantCareandGrowthTracker.git
-cd PlantCareandGrowthTracker
+git clone https://github.com/syedinzamamul16/Plant-Care-and-Growth-Tracker.git
+cd Plant-Care-and-Growth-Tracker
 ```
 
 ### 2. Build the Project
@@ -165,4 +165,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@syedinzamamul16](https://github.com/syedinzamamul16)
